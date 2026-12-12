@@ -112,4 +112,8 @@ Environment variables:
 
 The logo, sigil and icon are original artwork made for this project. They use no official logos, emblems or game assets, and the sigil's runes are an invented alphabet.
 
+## License
+
+Scarborough is free software under the [GNU General Public License v3.0 or later](LICENSE), with an added permission to use it with Valve's Steam client library. See [`NOTICE.md`](NOTICE.md).
+
 Bayonetta is a trademark of SEGA. This project is not affiliated with SEGA or PlatinumGames.
